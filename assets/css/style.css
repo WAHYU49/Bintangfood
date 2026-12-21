@@ -1,0 +1,628 @@
+/* =========================================
+   BINTANGFOOD - MAIN STYLESHEET
+========================================= */
+
+/* 1. ROOT VARIABLES */
+:root {
+    --primary: #f47721;
+    --primary-dark: #d95e0c;
+    --secondary: #1c1c1c;
+    --text: #333333;
+    --muted: #777777;
+    --white: #ffffff;
+    --light: #fff8f2;
+    --border: #eeeeee;
+
+    --font-main: 'DM Sans', Arial, sans-serif;
+
+    --container: 1200px;
+    --radius: 12px;
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+/* 2. RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+/* 3. GLOBAL CONTAINER */
+.container {
+    width: min(90%, var(--container));
+    margin: 0 auto;
+}
+
+section {
+    padding: 80px 0;
+}
+
+section h2 {
+    color: var(--secondary);
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+section > p {
+    color: var(--muted);
+}
+
+/* 4. HEADER & NAVIGATION */
+header {
+    width: 100%;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header nav {
+    max-width: var(--container);
+    min-height: 78px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+header nav > a {
+    color: var(--secondary);
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+header nav > a::first-letter {
+    color: var(--primary);
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header nav ul li a {
+    color: var(--secondary);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover,
+header nav ul li a.active {
+    color: var(--primary);
+}
+
+/* 5. HERO SECTION */
+#hero {
+    min-height: 570px;
+    padding: 120px 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(28, 28, 28, 0.96),
+            rgba(70, 42, 23, 0.88)
+        );
+
+    color: var(--white);
+}
+
+#hero h1 {
+    max-width: 850px;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+#hero p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* 6. PAGE HEADER */
+#page-header {
+    padding: 90px 24px;
+    text-align: center;
+    background: var(--light);
+}
+
+#page-header h1 {
+    color: var(--secondary);
+    font-size: clamp(34px, 5vw, 48px);
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+#page-header p {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* 7. BUTTONS & LINKS */
+section a:not([href^="#"]) {
+    transition: all 0.3s ease;
+}
+
+section a:not([href^="#"]) {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+section a:not([href^="#"]):hover {
+    color: var(--secondary);
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+#contact-form button,
+.button-primary {
+    display: inline-block;
+    padding: 13px 28px;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 7px;
+    font-weight: 700;
+    transition: background 0.3s ease;
+}
+
+#contact-form button:hover,
+.button-primary:hover {
+    background: var(--primary-dark);
+}
+
+/* 8. ABOUT SECTION */
+#about,
+#company-profile,
+#company-story,
+#vision,
+#mission,
+#brands-introduction,
+#gallery-introduction,
+#news-introduction,
+#contact-introduction {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 75px 24px;
+}
+
+#about {
+    text-align: center;
+}
+
+#about p,
+#company-profile p,
+#company-story p,
+#vision p,
+#mission p,
+#brands-introduction p,
+#gallery-introduction p,
+#news-introduction p,
+#contact-introduction p {
+    max-width: 760px;
+    color: var(--muted);
+    margin: 0 auto 20px;
+}
+
+#about h2,
+#company-profile h2,
+#company-story h2,
+#vision h2,
+#mission h2,
+#brands-introduction h2,
+#gallery-introduction h2,
+#news-introduction h2,
+#contact-introduction h2 {
+    text-align: center;
+}
+
+/* 9. BRANDS SECTION */
+#brands,
+#our-brands {
+    padding: 80px 24px;
+    background: var(--light);
+    text-align: center;
+}
+
+#brands > p,
+#our-brands > p {
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+.brand-list {
+    max-width: var(--container);
+    margin: 35px auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.brand-list a,
+.brand-item {
+    padding: 35px 22px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.brand-list a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 140px;
+    color: var(--secondary);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.brand-list a:hover,
+.brand-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.1);
+}
+
+.brand-item h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.brand-item p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+/* 10. GALLERY SECTION */
+#gallery,
+#gallery-filter,
+#gallery-list,
+#brand-gallery {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+#gallery {
+    text-align: center;
+}
+
+.gallery-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.gallery-categories button {
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    background: var(--white);
+    color: var(--secondary);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.gallery-categories button:hover,
+.gallery-categories button.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--white);
+}
+
+#gallery-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    min-height: 220px;
+    padding: 25px;
+    border-radius: var(--radius);
+    background: var(--light);
+    border: 1px solid var(--border);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.gallery-item p {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+/* 11. NEWS SECTION */
+#featured-news,
+#news-list {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.news-featured-item {
+    padding: 40px;
+    background: var(--light);
+    border-radius: var(--radius);
+    border-left: 5px solid var(--primary);
+}
+
+.news-featured-item p {
+    color: var(--muted);
+}
+
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.news-item {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.news-item:hover {
+    transform: translateY(-5px);
+}
+
+.news-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.news-item h3 {
+    color: var(--secondary);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.news-item p:last-child {
+    color: var(--muted);
+}
+
+/* 12. CONTACT SECTION */
+#contact-information,
+#contact-form {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+#contact-information {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+#contact-information h2 {
+    grid-column: 1 / -1;
+}
+
+.contact-item {
+    padding: 25px;
+    background: var(--light);
+    border-radius: var(--radius);
+}
+
+.contact-item h3 {
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: var(--muted);
+}
+
+#message-form {
+    max-width: 750px;
+    margin-top: 30px;
+}
+
+#message-form > div {
+    margin-bottom: 20px;
+}
+
+#message-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--secondary);
+    font-weight: 600;
+}
+
+#message-form input,
+#message-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    outline: none;
+    background: var(--white);
+    color: var(--text);
+    transition: border-color 0.3s ease;
+}
+
+#message-form input:focus,
+#message-form textarea:focus {
+    border-color: var(--primary);
+}
+
+#message-form textarea {
+    resize: vertical;
+}
+
+/* 13. BRAND DETAIL PAGES */
+.brand-page #brand-hero {
+    min-height: 350px;
+    padding: 90px 24px;
+    background: var(--secondary);
+    color: var(--white);
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-page #brand-hero h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.brand-page #brand-hero p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.brand-page > section:not(#brand-hero):not(#back-to-brands) {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 65px 24px;
+}
+
+.brand-page > section h2 {
+    margin-bottom: 15px;
+}
+
+.brand-page > section p {
+    color: var(--muted);
+}
+
+#back-to-brands {
+    padding: 30px 24px 80px;
+    text-align: center;
+}
+
+/* 14. FOOTER */
+footer {
+    padding: 30px 24px;
+    background: var(--secondary);
+    color: var(--white);
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* 15. GENERAL SPACING */
+#brands > h2,
+#our-brands > h2,
+#gallery > h2 {
+    margin-bottom: 15px;
+}
+
+#gallery > p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+/* 16. ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(244, 119, 33, 0.4);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   BINTANGFOOD LOGO
+======================================== */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.site-logo {
+    display: block;
+    width: auto;
+    height: 55px;
+    max-width: 190px;
+    object-fit: contain;
+}
+
+/* Penyesuaian tablet */
+@media (max-width: 992px) {
+    .site-logo {
+        height: 48px;
+        max-width: 165px;
+    }
+}
+
+/* Penyesuaian mobile */
+@media (max-width: 600px) {
+    .site-logo {
+        height: 42px;
+        max-width: 145px;
+    }
+}
