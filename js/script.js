@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
     initGalleryFilter();
+    initGalleryLightbox();
     initCurrentYear();
 });
 
@@ -7,7 +8,13 @@ document.addEventListener("DOMContentLoaded", function () {
  * Filter galeri berdasarkan kategori brand.
  */
 function initGalleryFilter() {
-    const filterButtons = document.querySelectorAll("[data-filter]");
+    const filter = document.getElementById("gallery-filter");
+
+    if (!filter) {
+        return;
+    }
+
+    const filterButtons = filter.querySelectorAll("[data-filter]");
     const galleryItems = document.querySelectorAll(
         ".gallery-item[data-category]"
     );
@@ -20,14 +27,12 @@ function initGalleryFilter() {
         button.addEventListener("click", function () {
             const selectedFilter = button.dataset.filter;
 
-            // Mengatur tombol filter aktif.
             filterButtons.forEach(function (item) {
-                item.classList.remove("active");
+                const isActive = item === button;
+                item.classList.toggle("active", isActive);
+                item.setAttribute("aria-pressed", String(isActive));
             });
 
-            button.classList.add("active");
-
-            // Menampilkan galeri sesuai kategori.
             galleryItems.forEach(function (item) {
                 const itemCategory = item.dataset.category;
 
@@ -38,6 +43,64 @@ function initGalleryFilter() {
                 item.hidden = !isVisible;
             });
         });
+    });
+}
+
+function initGalleryLightbox() {
+    const lightbox = document.getElementById("gallery-lightbox");
+
+    if (!lightbox) {
+        return;
+    }
+
+    const closeButton = lightbox.querySelector(".gallery-lightbox-close");
+    const lightboxLabel = lightbox.querySelector("#gallery-lightbox-label");
+    const lightboxCaption = lightbox.querySelector("#gallery-lightbox-title");
+    let activeButton = null;
+    let previousBodyOverflow = "";
+
+    function closeLightbox() {
+        lightbox.hidden = true;
+        document.body.style.overflow = previousBodyOverflow;
+        document.removeEventListener("keydown", handleKeydown);
+
+        if (activeButton) {
+            activeButton.focus();
+            activeButton = null;
+        }
+    }
+
+    function handleKeydown(event) {
+        if (event.key === "Escape") {
+            closeLightbox();
+            return;
+        }
+
+        if (event.key === "Tab") {
+            event.preventDefault();
+            closeButton.focus();
+        }
+    }
+
+    document.querySelectorAll(".gallery-image-button").forEach(function (button) {
+        button.addEventListener("click", function () {
+            const label = button.dataset.galleryLabel;
+            activeButton = button;
+            previousBodyOverflow = document.body.style.overflow;
+            lightboxLabel.textContent = label;
+            lightboxCaption.textContent = label;
+            lightbox.hidden = false;
+            document.body.style.overflow = "hidden";
+            closeButton.focus();
+            document.addEventListener("keydown", handleKeydown);
+        });
+    });
+
+    closeButton.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) {
+            closeLightbox();
+        }
     });
 }
 

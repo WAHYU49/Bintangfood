@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -8,21 +7,17 @@
 
     <title>Gallery | Bintangfood</title>
 
-    <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
-<body>
+<body class="gallery-page">
 
-    <!-- Header -->
     <header>
         <nav>
             <a href="index.html" class="logo" aria-label="Bintangfood - Home">
-                <img
-                    src="assets/images/bintangfood/4.png"
-                    alt="Logo Bintangfood"
-                    class="site-logo"
-                >
+                <img src="assets/images/bintangfood/4.png"
+                     alt="Logo Bintangfood"
+                     class="site-logo">
             </a>
 
             <ul>
@@ -36,69 +31,136 @@
         </nav>
     </header>
 
-    <!-- Main Content -->
     <main>
 
-        <!-- Page Header -->
-        <section id="page-header">
-            <h1>Our Gallery</h1>
-            <p>Explore Our Activities and Moments</p>
-        </section>
-
-        <!-- Gallery Introduction -->
-        <section id="gallery-introduction">
-            <h2>Moments of Bintangfood</h2>
-
-            <p>
-                Dokumentasi produk, aktivitas, dan berbagai kegiatan
-                dari brand yang berada di bawah Bintangfood.
-            </p>
-        </section>
-
-        <!-- Gallery Filter -->
-        <section id="gallery-filter">
-            <h2>Explore Our Gallery</h2>
-
-            <div class="gallery-categories">
-                <button type="button" data-filter="all">All</button>
-                <button type="button" data-filter="seblak-asgar">Seblak Asgar</button>
-                <button type="button" data-filter="cuanki-cep-bewok">Cuanki Cep Bewok</button>
-                <button type="button" data-filter="gayon">Gayon</button>
-                <button type="button" data-filter="catering">Catering</button>
+        <!-- Hero -->
+        <section id="page-header" class="gallery-hero">
+            <div class="gallery-hero-content">
+                <span class="section-label">OUR DOCUMENTATION</span>
+                <h1>Our Gallery</h1>
+                <p>
+                    Menjelajahi berbagai momen, produk, dan aktivitas
+                    dari brand yang berada di bawah Bintangfood.
+                </p>
             </div>
         </section>
 
-        <!-- Gallery Items -->
-        <section id="gallery-list">
-
-            <div class="gallery-item" data-category="seblak-asgar">
-                <p>Dokumentasi Seblak Asgar</p>
+        <!-- Introduction -->
+        <section class="gallery-intro-section">
+            <div class="gallery-container">
+                <span class="section-label">MOMENTS OF BINTANGFOOD</span>
+                <h2>Stories Through Pictures</h2>
+                <p>
+                    Setiap foto menjadi bagian dari dokumentasi
+                    perjalanan dan aktivitas berbagai brand Bintangfood.
+                    Temukan berbagai momen melalui galeri berikut.
+                </p>
             </div>
-
-            <div class="gallery-item" data-category="cuanki-cep-bewok">
-                <p>Dokumentasi Cuanki Cep Bewok Express</p>
-            </div>
-
-            <div class="gallery-item" data-category="gayon">
-                <p>Dokumentasi Gayon</p>
-            </div>
-
-            <div class="gallery-item" data-category="catering">
-                <p>Dokumentasi Catering Bintangfood</p>
-            </div>
-
         </section>
+
+        <!-- Gallery -->
+        <section id="gallery-list" class="gallery-main-section">
+            <div class="gallery-container">
+
+                <div class="gallery-heading">
+                    <span class="section-label">EXPLORE OUR GALLERY</span>
+                    <h2>Our Collection</h2>
+                </div>
+
+                <!-- Filter -->
+                <div id="gallery-filter" class="gallery-categories" role="group" aria-label="Filter kategori galeri">
+                    <button type="button" class="active" data-filter="all" aria-pressed="true">
+                        All
+                    </button>
+
+                    <button type="button" data-filter="seblak-asgar" aria-pressed="false">
+                        Seblak Asgar
+                    </button>
+
+                    <button type="button" data-filter="cuanki-cep-bewok" aria-pressed="false">
+                        Cuanki Cep Bewok
+                    </button>
+
+                    <button type="button" data-filter="gayon" aria-pressed="false">
+                        Gayon
+                    </button>
+
+                    <button type="button" data-filter="catering" aria-pressed="false">
+                        Catering
+                    </button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid">
+
+                    <article class="gallery-item" data-category="seblak-asgar">
+                        <button type="button" class="gallery-image-button" aria-label="Perbesar placeholder Seblak Asgar" data-gallery-label="Seblak Asgar">
+                            <span>SEBLAK ASGAR</span>
+                        </button>
+                        <div class="gallery-caption">
+                            <h3>Seblak Asgar</h3>
+                            <p>Dokumentasi brand Seblak Asgar</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="cuanki-cep-bewok">
+                        <button type="button" class="gallery-image-button" aria-label="Perbesar placeholder Cuanki Cep Bewok" data-gallery-label="Cuanki Cep Bewok">
+                            <span>CUANKI CEP BEWOK</span>
+                        </button>
+                        <div class="gallery-caption">
+                            <h3>Cuanki Cep Bewok Express</h3>
+                            <p>Dokumentasi brand Cuanki Cep Bewok</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="gayon">
+                        <button type="button" class="gallery-image-button" aria-label="Perbesar placeholder Gayon" data-gallery-label="Gayon">
+                            <span>GAYON</span>
+                        </button>
+                        <div class="gallery-caption">
+                            <h3>Gayon</h3>
+                            <p>Dokumentasi brand Gayon</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="catering">
+                        <button type="button" class="gallery-image-button" aria-label="Perbesar placeholder Catering Bintangfood" data-gallery-label="Catering Bintangfood">
+                            <span>CATERING BINTANGFOOD</span>
+                        </button>
+                        <div class="gallery-caption">
+                            <h3>Catering Bintangfood</h3>
+                            <p>Dokumentasi layanan catering</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="gallery-note">
+                    Foto produk dan aktivitas asli akan ditambahkan
+                    setelah materi dokumentasi tersedia.
+                </p>
+
+            </div>
+        </section>
+
+        <div class="gallery-lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="gallery-lightbox-title" hidden>
+            <div class="gallery-lightbox-panel">
+                <button type="button" class="gallery-lightbox-close" aria-label="Tutup lightbox">&times;</button>
+                <div class="gallery-lightbox-placeholder" aria-hidden="true">
+                    <span id="gallery-lightbox-label"></span>
+                </div>
+                <p class="gallery-lightbox-caption" id="gallery-lightbox-title"></p>
+            </div>
+        </div>
 
     </main>
 
-    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Bintangfood. All Rights Reserved.</p>
     </footer>
 
-    <!-- JavaScript -->
-    <script src="assets/js/script.js"></script>
-    <script src="assets/js/navigation.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/navigation.js"></script>
 
 </body>
 </html>
