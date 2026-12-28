@@ -50,7 +50,9 @@
     }
 
     .about-image-placeholder {
-        min-height: 250px;
+        width: 100%;
+        min-height: 0;
+        aspect-ratio: 4 / 3;
     }
 
     #page-header.about-hero,
@@ -330,5 +332,99 @@
 
     section h2 {
         font-size: 23px;
+    }
+}
+
+@media (max-width: 900px) {
+    header nav.site-nav {
+        min-height: 72px;
+        flex-direction: row;
+        gap: 12px;
+        padding: 10px 20px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        flex: 0 0 auto;
+        margin-left: auto;
+    }
+
+    header nav.site-nav .main-nav {
+        position: absolute;
+        top: calc(100% + 1px);
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 20px 16px;
+        border-top: 1px solid var(--border);
+        background: var(--white);
+        box-shadow: 0 14px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    header nav.site-nav .main-nav.is-open {
+        display: flex;
+    }
+
+    .main-nav a {
+        display: block;
+        padding: 10px 4px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 991px) {
+    .brand-list,
+    .brands-catalog-grid,
+    .about-brand-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .why-grid,
+    .values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-gallery-preview,
+    .home-news-preview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 599px) {
+    header nav.site-nav {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .site-logo {
+        height: 46px;
+        max-width: 165px;
+    }
+
+    .nav-toggle {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand-card-image,
+    .brand-catalog-image,
+    .gallery-image-button,
+    .image-placeholder,
+    .about-image-placeholder {
+        min-height: 0;
+    }
+
+    .why-grid,
+    .values-grid,
+    .home-gallery-preview,
+    .home-news-preview {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .home-gallery-preview {
+        grid-auto-rows: 210px;
     }
 }

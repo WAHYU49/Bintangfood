@@ -13,8 +13,8 @@
 <body class="news-page">
 
     <!-- Header -->
-    <header>
-        <nav>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Navigasi utama">
             <a href="index.html" class="logo" aria-label="Bintangfood - Home">
                 <img
                     src="assets/images/bintangfood/4.png"
@@ -23,7 +23,12 @@
                 >
             </a>
 
-            <ul>
+            <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="main-navigation">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <ul class="main-nav" id="main-navigation">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="brands.html">Our Brands</a></li>
@@ -41,8 +46,8 @@
                 <span class="news-eyebrow">BINTANGFOOD JOURNAL</span>
                 <h1>News & Articles</h1>
                 <p>
-                    Cerita, informasi, dan perkembangan terbaru
-                    dari Bintangfood bersama seluruh brand.
+                    Artikel pengenalan dan sudut pandang tentang Bintangfood
+                    serta brand-brand yang dinaunginya.
                 </p>
             </div>
         </section>
@@ -53,9 +58,9 @@
                 <span class="news-eyebrow">WHAT'S NEW</span>
                 <h2>Stay Connected With Us</h2>
                 <p>
-                    Ikuti berbagai informasi dan cerita seputar perjalanan,
-                    aktivitas, serta perkembangan Bintangfood dan brand
-                    yang berada di bawah naungannya.
+                    Baca konten editorial untuk mengenal perusahaan dan
+                    karakter setiap brand. Artikel di bawah ini merupakan
+                    materi pengenalan, bukan laporan peristiwa.
                 </p>
             </div>
         </section>
@@ -73,24 +78,18 @@
 
                 <article class="news-featured-card">
                     <div class="news-featured-visual">
-                        <div class="news-visual-placeholder">
-                            <span class="news-placeholder-mark">B</span>
-                            <span>BINTANGFOOD</span>
-                        </div>
+                        <!-- GANTI PLACEHOLDER THUMBNAIL DENGAN FOTO RESMI -->
+                        <div class="news-visual-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
                     </div>
 
                     <div class="news-featured-content">
                         <span class="news-category">BINTANGFOOD</span>
-                        <h3>
-                            Mengenal Bintangfood dan Perjalanan
-                            Mengembangkan Berbagai Brand Kuliner
-                        </h3>
+                        <h3>Mengenal Bintangfood dan Beragam Brand Kuliner di Bawah Naungannya</h3>
                         <p>
-                            Artikel utama mengenai profil, perjalanan,
-                            dan perkembangan Bintangfood akan ditampilkan
-                            pada bagian ini setelah materi resmi tersedia.
+                            Sebuah pengantar tentang peran Bintangfood dan
+                            empat identitas kuliner dalam portofolionya.
                         </p>
-                        <span class="news-coming-soon">Artikel segera hadir</span>
+                        <a class="text-link" href="#article-bintangfood">Baca artikel &rarr;</a>
                     </div>
                 </article>
             </div>
@@ -105,98 +104,115 @@
                         <h2>Latest News & Stories</h2>
                     </div>
                     <p class="news-section-description">
-                        Informasi terbaru dari setiap bagian Bintangfood.
+                        Artikel editorial untuk mengenal Bintangfood dan setiap brand.
                     </p>
                 </div>
 
                 <div class="news-grid">
                     <article class="news-card">
                         <div class="news-card-visual">
-                            <div class="news-visual-placeholder">
-                                <span class="news-placeholder-mark">B</span>
-                                <span>BINTANGFOOD</span>
-                            </div>
+                            <!-- GANTI PLACEHOLDER THUMBNAIL DENGAN FOTO RESMI -->
+                            <div class="news-visual-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
                         </div>
                         <div class="news-card-content">
                             <span class="news-category">BINTANGFOOD</span>
-                            <h3>Berita dan Informasi Bintangfood</h3>
+                            <h3>Mengenal Bintangfood dan Beragam Brand Kuliner di Bawah Naungannya</h3>
+                            <span class="news-date">Draft — tanggal publikasi belum ditentukan</span>
                             <p>
-                                Berbagai informasi mengenai aktivitas
-                                dan perkembangan Bintangfood.
+                                Bintangfood menjadi rumah bagi beberapa brand dengan nama dan karakter berbeda.
                             </p>
-                            <span class="news-card-status">Konten segera hadir</span>
+                            <details class="news-read-more" id="article-bintangfood">
+                                <summary>Read More</summary>
+                                <div class="news-article-body">
+                                    <p>Bintangfood memperkenalkan empat nama dalam portofolionya: Seblak Asgar, Cuanki Cep Bewok Express, Gayon, dan Catering Bintangfood. Setiap halaman brand memberi ruang untuk mengenal identitasnya.</p>
+                                    <p>Keberagaman nama tersebut menunjukkan bahwa satu rumah usaha dapat menaungi gagasan kuliner dengan pendekatan yang berbeda. Informasi produk, ketersediaan, dan operasional akan disampaikan setelah dikonfirmasi secara resmi.</p>
+                                    <p>Artikel ini merupakan pengenalan umum, bukan catatan sejarah atau pengumuman kegiatan perusahaan.</p>
+                                </div>
+                            </details>
                         </div>
                     </article>
 
                     <article class="news-card">
                         <div class="news-card-visual">
-                            <div class="news-visual-placeholder">
-                                <span class="news-placeholder-mark">SA</span>
-                                <span>SEBLAK ASGAR</span>
-                            </div>
+                            <!-- GANTI PLACEHOLDER THUMBNAIL DENGAN FOTO RESMI -->
+                            <div class="news-visual-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
                         </div>
                         <div class="news-card-content">
                             <span class="news-category">SEBLAK ASGAR</span>
-                            <h3>Cerita dan Aktivitas Seblak Asgar</h3>
-                            <p>
-                                Informasi seputar kegiatan, menu,
-                                dan perkembangan Seblak Asgar.
-                            </p>
-                            <span class="news-card-status">Konten segera hadir</span>
+                            <h3>Mengenal Seblak Asgar dan Ragam Sajian Seblak</h3>
+                            <span class="news-date">Draft — tanggal publikasi belum ditentukan</span>
+                            <p>Pengantar tentang seblak sebagai inspirasi kuliner dan identitas Seblak Asgar.</p>
+                            <details class="news-read-more" id="article-seblak">
+                                <summary>Read More</summary>
+                                <div class="news-article-body">
+                                    <p>Seblak dikenal sebagai sajian yang lekat dengan cita rasa berbumbu dan ragam bahan. Bentuk penyajian serta tingkat kepedasan dapat berbeda di setiap tempat.</p>
+                                    <p>Seblak Asgar adalah salah satu brand dalam portofolio Bintangfood. Informasi mengenai menu yang tersedia, bahan, harga, dan cara pemesanan belum dicantumkan sampai data resmi diterima.</p>
+                                    <p>Melalui halaman brand, pengunjung dapat mengikuti pembaruan identitas serta informasi yang telah dikonfirmasi.</p>
+                                </div>
+                            </details>
                         </div>
                     </article>
 
                     <article class="news-card">
                         <div class="news-card-visual">
-                            <div class="news-visual-placeholder">
-                                <span class="news-placeholder-mark">CB</span>
-                                <span>CUANKI CEP BEWOK</span>
-                            </div>
+                            <!-- GANTI PLACEHOLDER THUMBNAIL DENGAN FOTO RESMI -->
+                            <div class="news-visual-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
                         </div>
                         <div class="news-card-content">
                             <span class="news-category">CUANKI CEP BEWOK</span>
-                            <h3>Mengenal Cuanki Cep Bewok Express</h3>
-                            <p>
-                                Informasi kegiatan dan perkembangan
-                                Cuanki Cep Bewok Express.
-                            </p>
-                            <span class="news-card-status">Konten segera hadir</span>
+                            <h3>Cuanki Cep Bewok Express: Mengenal Sajian Cuanki</h3>
+                            <span class="news-date">Draft — tanggal publikasi belum ditentukan</span>
+                            <p>Kenali cuanki sebagai inspirasi sajian dan Cuanki Cep Bewok Express sebagai brand.</p>
+                            <details class="news-read-more" id="article-cuanki">
+                                <summary>Read More</summary>
+                                <div class="news-article-body">
+                                    <p>Cuanki merupakan nama sajian yang dikenal dalam khazanah kuliner Indonesia. Ragam bahan dan cara penyajian dapat berbeda sesuai konsep masing-masing penjual.</p>
+                                    <p>Cuanki Cep Bewok Express adalah brand Bintangfood yang mengangkat nama cuanki sebagai identitasnya. Rincian menu, komposisi, harga, dan lokasi belum tersedia untuk dipublikasikan.</p>
+                                    <p>Informasi aktual akan mengikuti materi resmi yang telah diverifikasi.</p>
+                                </div>
+                            </details>
                         </div>
                     </article>
 
                     <article class="news-card">
                         <div class="news-card-visual">
-                            <div class="news-visual-placeholder">
-                                <span class="news-placeholder-mark">G</span>
-                                <span>GAYON</span>
-                            </div>
+                            <!-- GANTI PLACEHOLDER THUMBNAIL DENGAN FOTO RESMI -->
+                            <div class="news-visual-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
                         </div>
                         <div class="news-card-content">
                             <span class="news-category">GAYON</span>
-                            <h3>Informasi dan Perkembangan Gayon</h3>
-                            <p>
-                                Cerita, aktivitas, dan informasi terbaru
-                                dari brand Gayon.
-                            </p>
-                            <span class="news-card-status">Konten segera hadir</span>
+                            <h3>Mengenal Gayon sebagai Salah Satu Brand Bintangfood</h3>
+                            <span class="news-date">Draft — tanggal publikasi belum ditentukan</span>
+                            <p>Pengantar Gayon dalam portofolio Bintangfood tanpa mengasumsikan kategori atau produknya.</p>
+                            <details class="news-read-more" id="article-gayon">
+                                <summary>Read More</summary>
+                                <div class="news-article-body">
+                                    <p>Gayon merupakan salah satu nama brand yang berada dalam portofolio Bintangfood. Kehadirannya melengkapi beragam identitas yang diperkenalkan melalui website ini.</p>
+                                    <p>Informasi mengenai kategori, produk, dan konsep Gayon belum dikonfirmasi. Karena itu, artikel ini tidak menyimpulkan bentuk penawaran ataupun karakter produk tertentu.</p>
+                                    <p>Profilnya akan diperbarui ketika deskripsi resmi tersedia.</p>
+                                </div>
+                            </details>
                         </div>
                     </article>
 
                     <article class="news-card">
                         <div class="news-card-visual">
-                            <div class="news-visual-placeholder">
-                                <span class="news-placeholder-mark">CBF</span>
-                                <span>CATERING BINTANGFOOD</span>
-                            </div>
+                            <!-- GANTI PLACEHOLDER THUMBNAIL DENGAN FOTO RESMI -->
+                            <div class="news-visual-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
                         </div>
                         <div class="news-card-content">
                             <span class="news-category">CATERING</span>
-                            <h3>Aktivitas Catering Bintangfood</h3>
-                            <p>
-                                Informasi layanan, kegiatan, dan
-                                perkembangan Catering Bintangfood.
-                            </p>
-                            <span class="news-card-status">Konten segera hadir</span>
+                            <h3>Mengenal Layanan Catering Bintangfood</h3>
+                            <span class="news-date">Draft — tanggal publikasi belum ditentukan</span>
+                            <p>Pengantar brand catering, dengan rincian layanan menunggu informasi resmi.</p>
+                            <details class="news-read-more" id="article-catering">
+                                <summary>Read More</summary>
+                                <div class="news-article-body">
+                                    <p>Catering Bintangfood adalah brand yang memperkenalkan layanan catering dalam portofolio perusahaan.</p>
+                                    <p>Kebutuhan acara, pilihan menu, kapasitas, jangkauan layanan, pemesanan, dan harga belum tersedia untuk dipastikan di sini. Silakan menghubungi Bintangfood untuk meminta informasi setelah saluran kontak resmi diumumkan.</p>
+                                    <p>Konten ini merupakan pengenalan, bukan pengumuman ketersediaan layanan tertentu.</p>
+                                </div>
+                            </details>
                         </div>
                     </article>
                 </div>
@@ -221,8 +237,15 @@
     </main>
 
     <!-- Footer -->
-    <footer>
-        <p>&copy; <span class="current-year">2026</span> Bintangfood. All Rights Reserved.</p>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>Bintangfood — rumah bagi beragam brand kuliner.</p>
+            <nav class="footer-links" aria-label="Navigasi footer">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="brands.html">Our Brands</a><a href="gallery.html">Gallery</a><a href="news.html">News</a><a href="contact.html">Contact</a>
+            </nav>
+            <p>Kontak resmi akan ditambahkan setelah dikonfirmasi.</p>
+            <p class="copyright">&copy; <span class="current-year">2026</span> Bintangfood.</p>
+        </div>
     </footer>
 
     <!-- JavaScript -->

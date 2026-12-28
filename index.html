@@ -14,8 +14,8 @@
 <body>
 
     <!-- HEADER -->
-    <header>
-        <nav>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Navigasi utama">
             <a href="index.html" class="logo" aria-label="Bintangfood - Home">
                 <img
                     src="assets/images/bintangfood/4.png"
@@ -24,7 +24,12 @@
                 >
             </a>
 
-            <ul>
+            <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="main-navigation">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <ul class="main-nav" id="main-navigation">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="brands.html">Our Brands</a></li>
@@ -43,14 +48,13 @@
                 <span class="section-label">WELCOME TO BINTANGFOOD</span>
 
                 <h1>
-                    One Home,<br>
-                    <span>Many Culinary Experiences.</span>
+                    Growing Together,<br>
+                    <span>Serving Better.</span>
                 </h1>
 
                 <p>
-                    Mengenal Bintangfood, rumah bagi berbagai brand
-                    kuliner dengan karakter, identitas, dan pengalaman
-                    yang berbeda.
+                    Bintangfood menaungi brand kuliner dengan identitas dan karakter
+                    yang beragam, sambil terus bertumbuh untuk melayani dengan lebih baik.
                 </p>
 
                 <div class="hero-actions">
@@ -58,8 +62,8 @@
                         Explore Our Brands
                     </a>
 
-                    <a href="about.html" class="btn btn-outline">
-                        Discover Bintangfood
+                    <a href="contact.html" class="btn btn-outline">
+                        Contact Us
                     </a>
                 </div>
             </div>
@@ -81,7 +85,7 @@
                 </p>
 
                 <a href="about.html" class="text-link">
-                    Learn More About Us &rarr;
+                    Learn More About Us
                 </a>
             </div>
         </section>
@@ -104,9 +108,8 @@
 
                 <!-- BRAND 1 -->
                 <article class="brand-card">
-                    <div class="brand-card-image">
-                        <span>Seblak Asgar</span>
-                    </div>
+                    <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                    <div class="brand-card-image" aria-label="Placeholder foto Seblak Asgar"><span class="placeholder-mark" aria-hidden="true">#</span></div>
 
                     <div class="brand-card-content">
                         <span class="brand-number">01 / OUR BRAND</span>
@@ -119,7 +122,7 @@
                         </p>
 
                         <a href="brands/seblak-asgar.html">
-                            Discover Brand &rarr;
+                            Discover Brand
                         </a>
                     </div>
                 </article>
@@ -127,9 +130,8 @@
 
                 <!-- BRAND 2 -->
                 <article class="brand-card">
-                    <div class="brand-card-image">
-                        <span>Cuanki Cep Bewok Express</span>
-                    </div>
+                    <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                    <div class="brand-card-image" aria-label="Placeholder foto Cuanki Cep Bewok Express"><span class="placeholder-mark" aria-hidden="true">#</span></div>
 
                     <div class="brand-card-content">
                         <span class="brand-number">02 / OUR BRAND</span>
@@ -142,7 +144,7 @@
                         </p>
 
                         <a href="brands/cuanki-cep-bewok.html">
-                            Discover Brand &rarr;
+                            Discover Brand
                         </a>
                     </div>
                 </article>
@@ -150,9 +152,8 @@
 
                 <!-- BRAND 3 -->
                 <article class="brand-card">
-                    <div class="brand-card-image">
-                        <span>Gayon</span>
-                    </div>
+                    <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                    <div class="brand-card-image" aria-label="Placeholder foto Gayon"><span class="placeholder-mark" aria-hidden="true">#</span></div>
 
                     <div class="brand-card-content">
                         <span class="brand-number">03 / OUR BRAND</span>
@@ -165,17 +166,15 @@
                         </p>
 
                         <a href="brands/gayon.html">
-                            Discover Brand &rarr;
+                            Discover Brand 
                         </a>
                     </div>
                 </article>
 
-
                 <!-- BRAND 4 -->
                 <article class="brand-card">
-                    <div class="brand-card-image">
-                        <span>Catering Bintangfood</span>
-                    </div>
+                    <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                    <div class="brand-card-image" aria-label="Placeholder foto Catering Bintangfood"><span class="placeholder-mark" aria-hidden="true">#</span></div>
 
                     <div class="brand-card-content">
                         <span class="brand-number">04 / OUR BRAND</span>
@@ -188,7 +187,7 @@
                         </p>
 
                         <a href="brands/catering-bintangfood.html">
-                            Discover Brand &rarr;
+                            Discover Brand 
                         </a>
                     </div>
                 </article>
@@ -202,7 +201,6 @@
             </div>
 
         </section>
-
 
         <!-- BRAND STATEMENT -->
         <section class="home-highlight">
@@ -226,6 +224,20 @@
         </section>
 
 
+        <!-- WHY BINTANGFOOD -->
+        <section class="home-why">
+            <div class="section-heading">
+                <span class="section-label">WHY BINTANGFOOD</span>
+                <h2>Focused on Thoughtful Growth</h2>
+                <p>Prinsip kerja yang membantu setiap brand berkembang dengan identitasnya sendiri.</p>
+            </div>
+            <div class="why-grid">
+                <article><span>01</span><h3>Brand-led</h3><p>Setiap brand diberi ruang untuk berkomunikasi sesuai karakter dan konsepnya.</p></article>
+                <article><span>02</span><h3>Quality-minded</h3><p>Perhatian pada mutu menjadi bagian penting dalam merancang pengalaman kuliner.</p></article>
+                <article><span>03</span><h3>Customer-focused</h3><p>Kebutuhan pelanggan menjadi pertimbangan dalam mengembangkan produk dan layanan.</p></article>
+            </div>
+        </section>
+
         <!-- GALLERY SECTION -->
         <section id="gallery" class="home-gallery">
 
@@ -235,17 +247,25 @@
                 <h2>Explore Our Gallery</h2>
 
                 <p>
-                    Lihat dokumentasi produk, kegiatan, dan
-                    berbagai momen dari brand Bintangfood.
+                    Pratinjau galeri brand Bintangfood. Seluruh foto
+                    akan diganti dengan dokumentasi resmi saat tersedia.
                 </p>
 
                 <a href="gallery.html" class="text-link">
-                    Explore Gallery &rarr;
+                    Explore Gallery 
                 </a>
+                <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                <div class="home-gallery-preview" aria-label="Placeholder foto galeri">
+                    <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                    <div class="home-gallery-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
+                    <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                    <div class="home-gallery-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
+                    <!-- GANTI PLACEHOLDER FOTO DENGAN FOTO RESMI -->
+                    <div class="home-gallery-placeholder"><span class="placeholder-mark" aria-hidden="true">#</span></div>
+                </div>
             </div>
 
         </section>
-
 
         <!-- NEWS SECTION -->
         <section id="news" class="home-news">
@@ -256,13 +276,18 @@
                 <h2>News & Updates</h2>
 
                 <p>
-                    Ikuti informasi dan perkembangan terbaru
-                    dari Bintangfood dan brand yang berada di bawahnya.
+                    Baca artikel pengenalan tentang Bintangfood dan
+                    brand yang berada di bawah naungannya.
                 </p>
 
                 <a href="news.html" class="text-link">
-                    Read More Articles &rarr;
+                    Read More Articles 
                 </a>
+                <div class="home-news-preview">
+                    <article><span class="news-category">BINTANGFOOD</span><h3>Mengenal Bintangfood dan Empat Brand Kuliner</h3><a href="news.html#article-bintangfood">Baca artikel &rarr;</a></article>
+                    <article><span class="news-category">SEBLAK ASGAR</span><h3>Mengenal Seblak Asgar dan Ragam Sajian Seblak</h3><a href="news.html#article-seblak">Baca artikel &rarr;</a></article>
+                    <article><span class="news-category">CUANKI CEP BEWOK</span><h3>Mengenal Sajian Cuanki</h3><a href="news.html#article-cuanki">Baca artikel &rarr;</a></article>
+                </div>
             </div>
 
         </section>
@@ -315,16 +340,17 @@
                 <a href="contact.html">Contact</a>
             </div>
 
+            <p>Alamat dan saluran kontak resmi akan ditambahkan setelah dikonfirmasi.</p>
             <p class="copyright">
-                &copy; 2026 Bintangfood. All Rights Reserved.
+                &copy; <span class="current-year">2026</span> Bintangfood.
             </p>
         </div>
     </footer>
 
 
     <!-- JAVASCRIPT -->
-    <script src="assets/js/script.js"></script>
-    <script src="assets/js/navigation.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/navigation.js"></script>
 
 </body>
 </html>

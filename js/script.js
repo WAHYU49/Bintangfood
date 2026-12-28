@@ -2,6 +2,9 @@ document.addEventListener("DOMContentLoaded", function () {
     initGalleryFilter();
     initGalleryLightbox();
     initCurrentYear();
+    initContactForm();
+    openArticleFromHash();
+    window.addEventListener("hashchange", openArticleFromHash);
 });
 
 /**
@@ -87,7 +90,7 @@ function initGalleryLightbox() {
             const label = button.dataset.galleryLabel;
             activeButton = button;
             previousBodyOverflow = document.body.style.overflow;
-            lightboxLabel.textContent = label;
+            lightboxLabel.textContent = "#";
             lightboxCaption.textContent = label;
             lightbox.hidden = false;
             document.body.style.overflow = "hidden";
@@ -115,4 +118,32 @@ function initCurrentYear() {
     yearElements.forEach(function (element) {
         element.textContent = currentYear;
     });
+}
+
+function initContactForm() {
+    const form = document.getElementById("message-form");
+    const feedback = document.getElementById("form-feedback");
+
+    if (!form || !feedback) {
+        return;
+    }
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        feedback.textContent =
+            "Formulir ini belum terhubung ke layanan pengiriman. Pesan Anda belum dikirim.";
+        feedback.hidden = false;
+    });
+}
+
+function openArticleFromHash() {
+    if (!window.location.hash) {
+        return;
+    }
+
+    const target = document.getElementById(window.location.hash.slice(1));
+
+    if (target && target.matches("details.news-read-more")) {
+        target.open = true;
+    }
 }
